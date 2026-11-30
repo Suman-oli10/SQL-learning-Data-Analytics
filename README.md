@@ -26,8 +26,10 @@ It serves as a reference for the concepts I have learned and a demonstration of 
 - **Aggregate Functions:** Performing calculations using `COUNT()`, `SUM()`, `AVG()`, `MIN()`, and `MAX()`.
 - **Data Grouping:** Grouping records using `GROUP BY` and filtering grouped results using `HAVING`.
 - **SQL Joins:** Combining data from multiple tables using `INNER JOIN`, `LEFT JOIN`, and `RIGHT JOIN`.
-- **Full Join Operations:** Retrieving matching and non-matching records from both tables using `LEFT JOIN`, `RIGHT JOIN`, and `UNION`.
-- **Table Aliases:** Using aliases to simplify table references in SQL queries.
+- **Full Joins:** Retrieving all matching and non-matching records from both tables using `LEFT JOIN`, `RIGHT JOIN`, and `UNION`.
+- **Exclusive Joins:** Retrieving only non-matching records using Left Exclusive Join, Right Exclusive Join, and Full Exclusive Join.
+- **Self Join:** Joining a table with itself to establish relationships between records, such as employees and their managers.
+- **Table Aliases:** Using aliases to simplify table references and distinguish between multiple instances of the same table.
 - **Data Manipulation:** Updating existing records using `UPDATE` and removing records using `DELETE`.
 - **Conditional Expressions:** Applying `CASE` expressions for conditional data updates.
 - **Practical SQL Exercises:** Creating employee databases, calculating average marks by city, grouping customer records by payment method, and performing data analysis queries.
@@ -96,7 +98,9 @@ Through this project, I have developed practical experience in:
 - Applying logical and comparison operators.
 - Performing calculations using aggregate functions.
 - Grouping and sorting records for analysis.
-- Combining data from multiple tables using SQL joins.
+- Combining data from multiple tables using different SQL joins.
+- Identifying matching and non-matching records.
+- Understanding relationships between employees and managers using self joins.
 - Updating and deleting database records.
 - Analyzing structured data using practical SQL queries.
 
