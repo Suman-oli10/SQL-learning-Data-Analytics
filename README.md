@@ -2,11 +2,11 @@
 
 A comprehensive collection of SQL tutorials, code examples, and practical exercises developed as part of my learning journey in SQL and data analytics.
 
-This repository demonstrates my understanding of SQL through hands-on practice with relational databases, data querying, filtering, aggregation, joins, and data manipulation.
+This repository demonstrates my understanding of SQL through hands-on practice with relational databases, data querying, filtering, aggregation, joins, subqueries, and data manipulation.
 
 ## Overview
 
-The repository is organized into SQL files containing practical examples of SQL concepts, ranging from database fundamentals and table creation to data retrieval, constraints, joins, and data manipulation.
+The repository is organized into SQL files containing practical examples of SQL concepts, ranging from database fundamentals and table creation to data retrieval, constraints, joins, subqueries, and data manipulation.
 
 It also includes three practice sets covering database creation, employee data management, data aggregation, grouping, sorting, and payment method analysis.
 
@@ -29,6 +29,8 @@ It serves as a reference for the concepts I have learned and a demonstration of 
 - **Full Joins:** Retrieving all matching and non-matching records from both tables using `LEFT JOIN`, `RIGHT JOIN`, and `UNION`.
 - **Exclusive Joins:** Retrieving only non-matching records using Left Exclusive Join, Right Exclusive Join, and Full Exclusive Join.
 - **Self Join:** Joining a table with itself to establish relationships between records, such as employees and their managers.
+- **Subqueries:** Writing queries inside other queries to retrieve data based on the results of inner queries.
+- **Nested Query Execution:** Using subqueries with aggregate functions such as `AVG()` to retrieve records that satisfy dynamically calculated conditions.
 - **Table Aliases:** Using aliases to simplify table references and distinguish between multiple instances of the same table.
 - **Data Manipulation:** Updating existing records using `UPDATE` and removing records using `DELETE`.
 - **Conditional Expressions:** Applying `CASE` expressions for conditional data updates.
@@ -60,6 +62,7 @@ SQL-Learning-Data-Analytics/
 ├── sql_basics.sql
 ├── classroom.sql
 ├── Joins_in_sql.sql
+├── SQL_sub_query.sql
 │
 ├── practice_set_1.sql
 ├── practice_set_2.sql
@@ -101,6 +104,8 @@ Through this project, I have developed practical experience in:
 - Combining data from multiple tables using different SQL joins.
 - Identifying matching and non-matching records.
 - Understanding relationships between employees and managers using self joins.
+- Writing subqueries to perform dynamic data retrieval.
+- Using aggregate functions within nested queries.
 - Updating and deleting database records.
 - Analyzing structured data using practical SQL queries.
 
