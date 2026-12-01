@@ -120,6 +120,17 @@ SELECT * FROM employee_data;
 -- TRUNCATE: it deletes the table's data
 
 
+-- UNION: returns unique records/No duplicates values.
+SELECT name FROM students
+UNION 
+SELECT name FROM teacher;
+
+-- UNION ALL: retuns duplicated value too
+SELECT name FROM students
+UNION ALL
+SELECT name FROM students;
+
+
  
 
  
