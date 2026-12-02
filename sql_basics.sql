@@ -125,6 +125,10 @@ SELECT name FROM students
 UNION 
 SELECT name FROM teacher;
 
+SELECT name FROM students
+UNION 
+SELECT name FROM students;
+
 -- UNION ALL: retuns duplicated value too
 SELECT name FROM students
 UNION ALL
